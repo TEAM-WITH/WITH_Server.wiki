@@ -20,3 +20,4 @@ http://18.222.189.150:3000/
 # My page
 
 # Home
+[동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
