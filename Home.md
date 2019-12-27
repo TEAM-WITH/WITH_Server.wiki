@@ -13,7 +13,7 @@ http://18.222.189.150:3000/
 
 [게시글 전체조회](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글전체조회)
 
-[게시글 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글조회)
+[게시글 상세조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
 [게시글 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글수정)
 
