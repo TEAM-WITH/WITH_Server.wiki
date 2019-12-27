@@ -18,10 +18,14 @@ http://18.222.189.150:3000/
 [게시글 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글수정)
 
 # My page
-[마이페이지 조회]
-[마이페이지 수정]
-[내가 쓴 게시글 목록 조회]
-[내가 쓴 게시글 조회]
+[마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/)마이페이지조회
+
+[마이페이지 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지수정)
+
+[작성한 게시글 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/작성한게시글목록조회)
+
+[작성한 게시글 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/작성한게시글조회)
+
 
 # Home
 [동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
