@@ -22,9 +22,9 @@ http://18.222.189.150:3000/
 # Home
 [동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
 
-[동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/여행지추천)
+[여행지 추천](https://github.com/TEAM-WITH/WITH_Server/wiki/여행지추천)
 
-[동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시물)
+[최근 본 게시물](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시물)
 
-[동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
+[국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
