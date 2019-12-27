@@ -22,7 +22,7 @@ http://18.222.189.150:3000/
 
 [마이페이지 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지수정)
 
-[나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글목록조회)
+[나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회)
 
 # Home
 [동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
