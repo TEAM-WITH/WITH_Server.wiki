@@ -19,6 +19,10 @@ http://18.222.189.150:3000/
 
 [마감 풀기](https://github.com/TEAM-WITH/WITH_Server/wiki/마감풀기)
 
+[즐거웠어요 반영(동행 평가)](https://github.com/TEAM-WITH/WITH_Server/wiki/즐거웠어요반영)
+
+[별로였어요 반영(동행 평가)](https://github.com/TEAM-WITH/WITH_Server/wiki/별로였어요반영)
+
 # My page
 [마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지조회)
 
