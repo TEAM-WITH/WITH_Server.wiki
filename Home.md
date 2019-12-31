@@ -31,7 +31,7 @@ http://18.222.189.150:3000/
 # Home
 [동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
 
-[여행지 추천](https://github.com/TEAM-WITH/WITH_Server/wiki/여행지추천)
+[추천 여행지](https://github.com/TEAM-WITH/WITH_Server/wiki/추천여행지)
 
 [최근 본 게시물](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시물)
 
