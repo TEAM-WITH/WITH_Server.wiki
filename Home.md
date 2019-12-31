@@ -19,8 +19,6 @@ http://18.222.189.150:3000/
 
 [게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글마감설정)
 
-[동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
-
 # My page
 [마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지조회)
 
@@ -41,6 +39,8 @@ http://18.222.189.150:3000/
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
 
 [동행 신청](https://github.com/TEAM-WITH/WITH_Server/wiki/동행신청)
+
+[동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
 
 [채팅 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅목록조회)
 
