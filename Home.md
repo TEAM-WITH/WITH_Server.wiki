@@ -33,7 +33,7 @@ http://18.222.189.150:3000/
 
 [추천 여행지](https://github.com/TEAM-WITH/WITH_Server/wiki/추천여행지)
 
-[최근 본 게시물](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시물)
+[최근 본 게시글](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시글)
 
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
