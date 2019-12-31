@@ -17,7 +17,7 @@ http://18.222.189.150:3000/
 
 [게시글 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글수정)
 
-[마감 풀기](https://github.com/TEAM-WITH/WITH_Server/wiki/마감풀기)
+[게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글마감설정)
 
 [동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
 
