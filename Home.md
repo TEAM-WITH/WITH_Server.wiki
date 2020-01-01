@@ -17,7 +17,7 @@ http://18.222.189.150:3000/
 
 [게시글 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글수정)
 
-[게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글마감 설정)
+[게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글마감설정)
 
 # My page
 [마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지조회)
