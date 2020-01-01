@@ -35,7 +35,7 @@ http://18.222.189.150:3000/
 
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
-[홈 이미지 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/홈이미지출력)
+[홈 배경 이미지 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/홈배경이미지출력)
 # Chat
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
 
