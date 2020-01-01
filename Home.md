@@ -26,9 +26,7 @@ http://18.222.189.150:3000/
 
 [나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
 
-[동행평가하기_좋아요]()
-
-[동행평가하기_싫어요]()
+[동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
 
 # Home
 [동행 친구 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/동행친구조회)
@@ -44,8 +42,6 @@ http://18.222.189.150:3000/
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
 
 [동행 신청](https://github.com/TEAM-WITH/WITH_Server/wiki/동행신청)
-
-[동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
 
 [채팅 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅목록조회)
 
