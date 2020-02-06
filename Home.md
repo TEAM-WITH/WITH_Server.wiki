@@ -1,7 +1,7 @@
 WITH Server WIKI
 
 # Base URL
-http://13.209.245.213:3000/
+http://52.78.41.75:3000/
 
 # User
 [회원가입](https://github.com/TEAM-WITH/WITH_Server/wiki/회원가입)
