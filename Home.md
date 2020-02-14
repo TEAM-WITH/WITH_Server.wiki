@@ -8,6 +8,8 @@ http://52.78.41.75:3000/
 
 [로그인](https://github.com/TEAM-WITH/WITH_Server/wiki/로그인)
 
+[둘러보기](https://github.com/TEAM-WITH/WITH_Server/wiki/둘러보기)
+
 # Board
 [게시글 작성](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글작성)
 
