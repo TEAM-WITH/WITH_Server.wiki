@@ -30,6 +30,8 @@ http://52.78.41.75:3000/
 
 [동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
 
+[비밀번호 변경](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
+
 # Home
 [추천 여행지](https://github.com/TEAM-WITH/WITH_Server/wiki/추천여행지)
 
