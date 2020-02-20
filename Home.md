@@ -10,6 +10,8 @@ http://52.78.41.75:3000/
 
 [둘러보기](https://github.com/TEAM-WITH/WITH_Server/wiki/둘러보기)
 
+[자동로그인_토큰 갱신](https://github.com/TEAM-WITH/WITH_Server/wiki/자동로그인_토큰 갱신)
+
 # Board
 [게시글 작성](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글작성)
 
