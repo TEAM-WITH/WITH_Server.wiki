@@ -32,15 +32,9 @@ http://52.78.41.75:3000/
 
 [나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
 
-[동행 평가](https://github.com/TEAM-WITH/WITH_Server/wiki/동행평가)
-
 [비밀번호 변경](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
 
 # Home
-[추천 여행지](https://github.com/TEAM-WITH/WITH_Server/wiki/추천여행지)
-
-[최근 본 게시글](https://github.com/TEAM-WITH/WITH_Server/wiki/최근본게시글)
-
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
 [홈 배경 이미지 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/홈배경이미지출력)
