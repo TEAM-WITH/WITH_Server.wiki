@@ -6,6 +6,8 @@ http://52.78.41.75:3000/
 # User
 [회원가입](https://github.com/TEAM-WITH/WITH_Server/wiki/회원가입)
 
+[아이디 중복확인](https://github.com/TEAM-WITH/WITH_Server/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8)
+
 [로그인](https://github.com/TEAM-WITH/WITH_Server/wiki/로그인)
 
 [둘러보기](https://github.com/TEAM-WITH/WITH_Server/wiki/둘러보기)
