@@ -12,6 +12,8 @@ http://52.78.41.75:3000/
 
 [둘러보기](https://github.com/TEAM-WITH/WITH_Server/wiki/둘러보기)
 
+[토큰검증](https://github.com/TEAM-WITH/WITH_Server/wiki/토큰검증)
+
 [토큰갱신](https://github.com/TEAM-WITH/WITH_Server/wiki/토큰갱신)
 
 # Board
