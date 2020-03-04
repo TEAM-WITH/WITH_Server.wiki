@@ -36,6 +36,8 @@ http://52.78.41.75:3000/
 
 [비밀번호 변경](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
 
+[본인인증](https://github.com/TEAM-WITH/WITH_Server/wiki/본인인증)
+
 # Home
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
