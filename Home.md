@@ -34,7 +34,7 @@ http://52.78.41.75:3000/
 
 :x: [나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
 
-[관심사 목록 조회] (https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+[관심사 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 [비밀번호 변경](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
 
