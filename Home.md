@@ -38,6 +38,8 @@ http://52.78.41.75:3000/
 
 [본인인증](https://github.com/TEAM-WITH/WITH_Server/wiki/본인인증)
 
+[문의하기](https://github.com/TEAM-WITH/WITH_Server/wiki/문의하기)
+
 # Home
 :x: [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
