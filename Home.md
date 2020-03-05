@@ -12,7 +12,7 @@ http://52.78.41.75:3000/
 
 [둘러보기](https://github.com/TEAM-WITH/WITH_Server/wiki/둘러보기)
 
-[비밀번호 찾기](https://github.com/TEAM-WITH/WITH_Server/wiki/비밀번호찾기)
+[비밀번호 찾기](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
 
 [토큰검증](https://github.com/TEAM-WITH/WITH_Server/wiki/토큰검증)
 
