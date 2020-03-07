@@ -50,7 +50,7 @@ http://52.78.41.75:3000/
 :x: [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
 # Chat
-:x: [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
+[채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
 
 :x: [동행 신청](https://github.com/TEAM-WITH/WITH_Server/wiki/동행신청)
 
