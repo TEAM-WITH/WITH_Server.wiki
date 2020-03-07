@@ -34,7 +34,7 @@ http://52.78.41.75:3000/
 
 :x: [마이페이지 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지수정)
 
-:x: [나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
+[나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
 
 [관심사 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
