@@ -44,7 +44,7 @@ http://52.78.41.75:3000/
 
 [문의하기](https://github.com/TEAM-WITH/WITH_Server/wiki/문의하기)
 
-[공지사항 전체조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
+[공지사항 전체조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%A0%84%EC%B2%B4%EC%A1%B0%ED%9A%8C)
 
 [공지사항 세부조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
