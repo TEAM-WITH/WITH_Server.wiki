@@ -54,7 +54,7 @@ http://52.78.41.75:3000/
 # Chat
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
 
-:x: [동행 신청](https://github.com/TEAM-WITH/WITH_Server/wiki/동행신청)
+[동행 신청](https://github.com/TEAM-WITH/WITH_Server/wiki/동행신청)
 
 [채팅 목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅목록조회)
 
