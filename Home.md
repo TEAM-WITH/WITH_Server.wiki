@@ -32,7 +32,7 @@ http://52.78.41.75:3000/
 # My page
 [마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지조회)
 
-:x: [마이페이지 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지수정)
+[마이페이지 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%88%98%EC%A0%95)
 
 [나의 게시글 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/나의게시글전체조회) 
 
