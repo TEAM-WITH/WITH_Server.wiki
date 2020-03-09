@@ -60,3 +60,4 @@ http://52.78.41.75:3000/
 
 [위드 메이트 채팅목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/위드메이트채팅목록조회)
 
+[신고하기](https://github.com/TEAM-WITH/WITH_Server/wiki/신고하기)
