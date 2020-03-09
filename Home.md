@@ -21,7 +21,7 @@ http://52.78.41.75:3000/
 # Board
 [게시글 작성](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글작성)
 
-:x: [게시글 전체조회](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글전체조회)
+:x: [게시글 전체조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%84%EC%B2%B4%EC%A1%B0%ED%9A%8C)
 
 :x: [게시글 상세조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
