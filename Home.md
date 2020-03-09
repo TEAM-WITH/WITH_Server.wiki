@@ -49,7 +49,7 @@ http://52.78.41.75:3000/
 [공지사항 세부조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
 # Home
-:x: [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
+[국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
 # Chat
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
