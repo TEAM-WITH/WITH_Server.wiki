@@ -14,6 +14,8 @@ http://52.78.41.75:3000/
 
 [비밀번호 찾기](https://github.com/TEAM-WITH/WITH_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
 
+[회원탈퇴](https://github.com/TEAM-WITH/WITH_Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
+
 [토큰검증](https://github.com/TEAM-WITH/WITH_Server/wiki/토큰검증)
 
 [토큰갱신](https://github.com/TEAM-WITH/WITH_Server/wiki/토큰갱신)
