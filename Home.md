@@ -48,6 +48,8 @@ http://52.78.41.75:3000/
 
 [공지사항 세부조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
+[회원 탈퇴](https://github.com/TEAM-WITH/WITH_Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
+
 # Home
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
