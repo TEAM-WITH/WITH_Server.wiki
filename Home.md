@@ -27,7 +27,7 @@ http://52.78.41.75:3000/
 
 [게시글 수정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글수정)
 
-[게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글마감설정)
+[게시글 마감 설정](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%A7%88%EA%B0%90%EC%84%A4%EC%A0%95)
 
 # My page
 [마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지조회)
