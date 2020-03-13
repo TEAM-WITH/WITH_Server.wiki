@@ -55,7 +55,7 @@ http://52.78.41.75:3000/
 # Home
 [국가 리스트 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/국가리스트출력)
 
-[국가 이미지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B5%AD%EA%B0%80-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B6%9C%EB%A0%A5)
+[지역 이미지 출력](https://github.com/TEAM-WITH/WITH_Server/wiki/%EC%A7%80%EC%97%AD-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B6%9C%EB%A0%A5)
 
 # Chat
 [채팅방 개설](https://github.com/TEAM-WITH/WITH_Server/wiki/채팅방개설)
