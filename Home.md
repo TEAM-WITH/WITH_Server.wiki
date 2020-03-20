@@ -65,3 +65,8 @@ http://52.78.41.75:3000/
 [위드 메이트 채팅목록 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/위드메이트채팅목록조회)
 
 [신고하기](https://github.com/TEAM-WITH/WITH_Server/wiki/신고하기)
+
+# Policy
+[서비스 이용약관](https://github.com/TEAM-WITH/WITH_Server/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80)
+
+[개인정보 처리방침](https://github.com/TEAM-WITH/WITH_Server/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8)
